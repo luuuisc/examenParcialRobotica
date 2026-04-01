@@ -1,0 +1,24 @@
+# MATLAB
+*.asv          # Auto-save files
+*.m~           # Backup files
+*.mex*         # Compiled MEX files
+*.slxc         # Simulink cache
+*.slx.autosave # Simulink autosave
+*.mdl.autosave
+*.mat          # MAT-files (data) — remove this line if you want to track data files
+*.fig          # Figure files (optional, remove if you want to track figures)
+octave-workspace
+
+# Simulink code generation
+slprj/
+codegen/
+
+# Jupyter (exportado desde MATLAB)
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
